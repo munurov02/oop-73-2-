@@ -24,6 +24,7 @@ class MageHero(Hero):
 
     def action(self):
         print(f"Маг {self.name} кастует заклинание! MP: {self.mp}")
+        s
 
 
 # Дочерний класс воина героя
