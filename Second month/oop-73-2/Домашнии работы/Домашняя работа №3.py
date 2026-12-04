@@ -27,7 +27,7 @@ class Warrior(Hero):
 
     def attack(self):
         print(f"{self.name} атакует мечом!")
-
+    
 
 class Mage(Hero):
 
