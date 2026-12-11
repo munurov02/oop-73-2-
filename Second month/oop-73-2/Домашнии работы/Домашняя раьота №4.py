@@ -39,7 +39,7 @@ class Money:
 money1 = Money(100, "USD")
 money2 = Money(5000, "KGS")
 
-print("Сложение:", money1 + money2)
+print("Сложение:", money1 + money2)зш
 print("Вычитание:", money1 - money2)
 print("Умножение:", money1 * 3)
 print("Деление:", money1 / 2)
