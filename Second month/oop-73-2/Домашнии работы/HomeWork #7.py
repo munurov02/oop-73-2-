@@ -1,13 +1,10 @@
 
 import sqlite3
 
-# Подключаемся к базе данных
 conn = sqlite3.connect("store.db")
 
-# Создаём курсор для выполнения SQL-команд
 cursor = conn.cursor()
 
-# Создаём таблицу товаров
 cursor.execute("""
 CREATE TABLE IF NOT EXISTS products (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -17,10 +14,8 @@ CREATE TABLE IF NOT EXISTS products (
 )
 """)
 
-# Сохраняем изменения
 conn.commit()
 
-# Закрываем соединение
 conn.close()
 
 print("База данных успешно создана!")
@@ -29,7 +24,6 @@ print("База данных успешно создана!")
 import sqlite3
 
 
-# Подключение и создание таблицы
 def create_database():
     conn = sqlite3.connect("store.db")
     cursor = conn.cursor()
@@ -47,7 +41,6 @@ def create_database():
     conn.close()
 
 
-# CREATE — добавление товара
 def create_product(name, price, quantity):
     conn = sqlite3.connect("store.db")
     cursor = conn.cursor()
@@ -63,7 +56,6 @@ def create_product(name, price, quantity):
     print("Товар успешно добавлен!")
 
 
-# READ — получение всех товаров
 def read_products():
     conn = sqlite3.connect("store.db")
     cursor = conn.cursor()
@@ -78,7 +70,6 @@ def read_products():
     conn.close()
 
 
-# UPDATE — изменение цены товара
 def update_product(id, price):
     conn = sqlite3.connect("store.db")
     cursor = conn.cursor()
@@ -98,7 +89,6 @@ def update_product(id, price):
     conn.close()
 
 
-# DELETE — удаление товара
 def delete_product(id):
     conn = sqlite3.connect("store.db")
     cursor = conn.cursor()

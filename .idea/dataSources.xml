@@ -15,5 +15,12 @@
       <jdbc-url>jdbc:sqlite:C:\Users\Admin\PycharmProjects\oop-73-2-\Second month\oop-73-2\Домашнии работы\store.db</jdbc-url>
       <working-dir>$ProjectFileDir$</working-dir>
     </data-source>
+    <data-source source="LOCAL" name="cinema.db" uuid="367fc912-c187-499d-9a34-524b7dc35eb4">
+      <driver-ref>sqlite.xerial</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>org.sqlite.JDBC</jdbc-driver>
+      <jdbc-url>jdbc:sqlite:C:\Users\Admin\PycharmProjects\oop-73-2-\Second month\oop-73-2\Домашнии работы\cinema.db</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
   </component>
 </project>
